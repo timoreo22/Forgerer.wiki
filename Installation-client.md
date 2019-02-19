@@ -13,7 +13,7 @@ Une fenêtre contextuelle comme celle-ci apparaîtra (le texte dans les deux bou
 Choisissez la version de minecraft souhaitée et cliquez sur OK.
 
 Après quelques instants, une nouvelle fenêtre contextuelle apparaît (le texte des deux boutons du bas peut changer en fonction de la langue du système d'exploitation).
-[img vers forge] (https://image.noelshack.com/files/2018/28/1/1531119492-img1.png)
+[img vers forge](https://image.noelshack.com/files/2018/28/1/1531119492-img1.png)
 
 Choisissez la version de forge souhaitée  (si vous ne le savez pas, prenez celle du haut), puis cliquez sur OK.
 Un autre nouveau popup apparaît
