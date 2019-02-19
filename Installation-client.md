@@ -17,12 +17,12 @@ Après quelques instants, une nouvelle fenêtre contextuelle apparaît (le texte
 
 Choisissez la version de forge souhaitée  (si vous ne le savez pas, prenez celle du haut), puis cliquez sur OK.
 Un autre nouveau popup apparaît
-[img forgerer popup] (https://image.noelshack.com/files/2018/28/1/1531119709-img1.png)
+[img forgerer popup](https://image.noelshack.com/files/2018/28/1/1531119709-img1.png)
 
 Choisissez "Forge Client".
 
 Une fenêtre "semblable à une console" apparaîtra
 
-[img consl forge] (https://image.noelshack.com/files/2018/28/1/1531120014-img1.png)
+[img consl forge](https://image.noelshack.com/files/2018/28/1/1531120014-img1.png)
 
 Attendez que ça se ferme et vous avez terminé! fermez l'"Explorateur de fichiers" et forge est installé sur minecraft!
